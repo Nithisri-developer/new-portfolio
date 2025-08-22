@@ -1,0 +1,23 @@
+*{
+	padding: 0;
+	margin: 0;
+}
+body{
+	overflow-x: :hidden;
+}
+.carousel-item img 
+{
+	height: 80vh;
+	width: 100%;
+}
+h1{
+	font-family: 'Dancing Script', cursive;
+}
+.card-body img{
+	min-width: 50%;
+	max-height: 200px;
+}
+.contact img{
+	height: 400px;
+	width: 400px;
+}
